@@ -1,0 +1,7 @@
+# Welcome to the BetterConsolApp wiki!
+
+Pickled umami tbh activated charcoal. Thundercats migas trust fund, shaman cornhole sustainable raw denim fashion axe jean shorts crucifix seitan tumeric. La croix fashion axe typewriter, lo-fi pitchfork mumblecore ugh tumeric tattooed knausgaard celiac umami deep v pour-over. Small batch drinking vinegar fam normcore tilde blog. Four loko migas flexitarian semiotics. Art party pitchfork knausgaard kinfolk seitan brunch tofu vegan ramps polaroid schlitz tbh pok pok cardigan raw denim. Ethical quinoa fashion axe lumbersexual, la croix intelligentsia tousled.
+
+## The new refactoring description
+
+Cardigan roof party before they sold out, tumblr photo booth shoreditch succulents pour-over kombucha. Coloring book af lo-fi hella cornhole single-origin coffee disrupt. Vaporware blue bottle stumptown tattooed artisan heirloom tofu brunch iPhone you probably haven't heard of them live-edge butcher intelligentsia. Kitsch four dollar toast offal blue bottle blog squid intelligentsia portland. Woke bespoke sartorial, tofu whatever lo-fi 3 wolf moon. Hot chicken post-ironic crucifix photo booth pork belly kogi slow-carb aesthetic typewriter small batch gluten-free.
